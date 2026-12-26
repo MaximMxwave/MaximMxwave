@@ -166,7 +166,6 @@
 [<img src="/Airlife API and Web.png" width="255px" hspace="10px" alt="Сертификат об окончании стажировки»">](https://raw.githubusercontent.com/MaximOlesov/MaximOlesov/refs/heads/main/Airlife%20API%20and%20Web.png)
 [<img src="/Kvadra API and Web.png" width="255px" hspace="10px" alt="Сертификат об окончании стажировки»">](https://raw.githubusercontent.com/MaximOlesov/MaximOlesov/refs/heads/main/Kvadra%20API%20and%20Web.png)
 
-
 <br>
 
 ## 📃 Сертификаты
@@ -175,7 +174,7 @@
 
 [<img src="/stepik_python.png" width="585px" hspace="10px" alt="Сертификат stepik python">](https://raw.githubusercontent.com/MaximOlesov/MaximOlesov/refs/heads/main/stepik_python.png)
 
-[<img src="/sber21_cet.png" width="585px" hspace="10px" alt="Сертификат Sber 21 Agentic Coding L1">](https://githubusercontent.com)
+[<img src="/sber21_cet.png" width="585px" hspace="10px" alt="Сертификат Sber 21 Agentic Coding L1">](https://raw.githubusercontent.com/MaximOlesov/MaximOlesov/refs/heads/main/sber21_cet.png)
 
 <br>
 
