@@ -175,6 +175,8 @@
 
 [<img src="/stepik_python.png" width="585px" hspace="10px" alt="Сертификат stepik python">](https://raw.githubusercontent.com/MaximOlesov/MaximOlesov/refs/heads/main/stepik_python.png)
 
+[<img src="/sber21_cet.png" width="585px" hspace="10px" alt="Сертификат Sber 21 Agentic Coding L1">](https://raw.githubusercontent.com/MaximOlesov/MaximOlesov/refs/heads/main/sber21_cet,png)
+
 <br>
 
 ## <img src='https://github.com/MaximMxwave/MaximMxwave/blob/main/hands.png' width="30px" height=30px> Контакты
